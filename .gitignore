@@ -1,0 +1,16 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+linkedin.log
+impl_plan_1.md
+implementation_plan.md
+context.md
+phase_plan.md
+task.md
